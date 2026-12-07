@@ -17,32 +17,37 @@ This repository contains sample applications that demonstrate frozen rows and fr
 
 ## Prerequisites
 
-- Visual Studio 2022 or Visual Studio Code
-- .NET SDK compatible with the project's target framework
+* [.NET SDK 10.0](https://dotnet.microsoft.com/en-us/download/dotnet/10.0) or later
+* [Visual Studio 2026](https://visualstudio.microsoft.com/downloads/) or [Visual Studio Code](https://code.visualstudio.com/)
 
-## How to Run the Project
+## How to run the project
 
-**Visual Studio 2022**
+**Visual Studio 2026**:
 
-1. Clone or download this repository.
-2. Open the solution file located in either the `Frozen_Server` or `Frozen_Wasm` folder.
-3. Restore all NuGet packages.
-4. Set the corresponding startup project if required.
-6. Build the solution.
-7. Run the application using `Ctrl+F5`.
+* Checkout this project to a location in your disk.
+* Open the project (Wasm/Server -> `Grid_Frozen.csproj`) file.
+* Restore the NuGet packages.
+* Run the project.
 
-**Visual Studio Code**
+**Visual Studio Code**:
 
-1. Open the repository folder in Visual Studio Code.
-2. Open the integrated terminal.
-3. Navigate to either the `Frozen_Server` or `Frozen_Wasm` project directory.
+* Clone or download this repository.
+* Open the repository folder in Visual Studio Code.
+* Open the integrated terminal.
+* Ensure that you are in the repository root directory where the (Wasm/Server -> `Grid_Frozen.csproj`) file is located.
+* Restore the project dependencies:
 
 ```bash
 dotnet restore
+```
+
+* Run the application:
+
+```bash
 dotnet run
 ```
 
-4. Open the local application URL displayed in the terminal after the application starts.
+Open the URL displayed in the terminal after the application starts.
 
 ## Project Structure
 
