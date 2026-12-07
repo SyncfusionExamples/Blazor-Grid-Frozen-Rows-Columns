@@ -17,12 +17,12 @@ This repository contains sample applications that demonstrate frozen rows and fr
 
 ## Prerequisites
 
-- Visual Studio 2022 or Visual Studio Code
-- .NET SDK compatible with the project's target framework
+- Visual Studio 2022 or later or Visual Studio Code
+- .NET 10 SDK
 
 ## How to Run the Project
 
-**Visual Studio 2022**
+**Visual Studio 2022 or later**
 
 1. Clone or download this repository.
 2. Open the solution file located in either the `Frozen_Server` or `Frozen_Wasm` folder.
